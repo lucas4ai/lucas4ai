@@ -11,15 +11,15 @@
 [<img src="https://img.shields.io/badge/csdn-115K%2B%20%E9%98%85%E8%AF%BB-FC5531?style=flat-square" />](https://blog.csdn.net/liferecords)
 [<img src="https://img.shields.io/badge/51cto-200K%2B%20%E9%98%85%E8%AF%BB-3987C6?style=flat-square" />](https://blog.51cto.com/liferecords)
 [<img src="https://img.shields.io/badge/%E6%8E%98%E9%91%91-@lucas-1E80FF?style=flat-square" />](https://juejin.cn/user/787716706933655)
-[<img src="https://komarev.com/ghpvc/?username=yjmm10&style=flat-square&color=5B9CF6&shorter=true" alt="views" />](https://github.com/yjmm10)
+[<img src="https://komarev.com/ghpvc/?username=lucas4ai&style=flat-square&color=5B9CF6&shorter=true" alt="views" />](https://github.com/lucas4ai)
 
 </div>
 
-**🧠 关注** 多模态文档理解 —— 版面 · 表格 · 印章 · 公式，让机器真正"读懂"文档，正在 [docvlm](https://github.com/yjmm10/docvlm) 上实践
+**🧠 关注** 多模态文档理解 —— 版面 · 表格 · 印章 · 公式，让机器真正"读懂"文档，正在 [docvlm](https://github.com/lucas4ai/docvlm) 上实践
 
-**🤖 在做** 把科研与创作的工作流拆成可复用的 agent 技能 —— 论文检索精读 · PDF 解析 · 科技写作（[lusca-skill](https://github.com/yjmm10/lusca-skill)）
+**🤖 在做** 把科研与创作的工作流拆成可复用的 agent 技能 —— 论文检索精读 · PDF 解析 · 科技写作（[lusca-skill](https://github.com/lucas4ai/lusca-skill)）
 
-**✍️ 攒着** 一套内容自动化工具：文章一键多发（[MediaSync](https://github.com/yjmm10/MediaSync)）· CSDN 标注插件（[csdn-anno](https://github.com/yjmm10/csdn-anno)）
+**✍️ 攒着** 一套内容自动化工具：文章一键多发（[MediaSync](https://github.com/lucas4ai/MediaSync)）· CSDN 标注插件（[csdn-anno](https://github.com/lucas4ai/csdn-anno)）
 
 **🔭 想做** 领域模型微调落地：小数据 · 高价值场景 · AI 内容工厂（采集 → 创作 → 分发全自动）
 
@@ -34,8 +34,8 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yjmm10/yjmm10/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/yjmm10/yjmm10/output/github-contribution-grid-snake.svg" alt="snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucas4ai/lucas4ai/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/lucas4ai/lucas4ai/output/github-contribution-grid-snake.svg" alt="snake" width="100%" />
 </picture>
 
 <div align="center">
